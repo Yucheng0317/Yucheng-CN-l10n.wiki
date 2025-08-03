@@ -1,0 +1,31 @@
+== 软件介绍==
+
+一款卫星状态显示工具。支持显示各国的各种卫星系统信号与分布。可显示经纬度、海拔、方位、实时速度等。可记录并以GPX轨迹导出轨迹。内嵌多地图服务。
+
+== 版本信息==
+
+* 版本：0.9.14b（谷歌渠道）
+
+* 原作者：Harnsch Ges.m.b.H.
+
+* 修改内容：汉化（原创汉化：予澄 + 必应翻译 + MT管理器）
+
+== 声明内容==
+
+* 声明：发布的成品软件仅涉及汉化界面语言，将广告块大小修改为0x0。不涉及绿化订阅，软件内也不会显示绿化已绿化的界面（软件内订阅特权仅包含免广告）。
+
+== 下载==
+===Github仓库===
+https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/GNSS%20Status
+
+===网盘===
+* 【蓝奏】提取码：ycyc
+
+[https://xiaolaoshu.lanzouv.com/ijsVI261k8qj]
+
+* 【123盘】提取码：ycyc
+
+[https://www.123pan.cn/s/aVFtVv-GtDOA.html]
+
+===吾爱破解===
+[https://www.52pojie.cn/thread-1948872-1-1.html]
