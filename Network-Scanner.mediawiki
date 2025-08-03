@@ -1,0 +1,35 @@
+扫描网络内所有主机，可以了解WiFi使用者与每台设备的更多信息。同时支持-arp读取，icmp ping，udp ping，dns请求的扫描模式与筛选。
+
+* 软件还有许多实用工具内置：Ping工具、IP信息查询、路由追踪、端口扫描、WOL网络唤醒、远程端口扫描。
+
+不错的安卓端的网络工具。
+
+== 版本信息 ==
+
+*版本：2.7.0
+
+*原作者：First Row
+
+*修改内容：汉化（原创汉化：百度翻译 +予澄 精校+ MT管理器）
+
+== 声明内容 ==
+
+声明：发布的成品软件仅涉及汉化界面语言，原软件包来自他人修改的完整功能英文版。
+
+== 下载==
+
+===Github仓库===
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/Network20%Scanner 前往]
+===网盘===
+*【蓝奏】提取码：ycyc
+
+[https://xiaolaoshu.lanzouv.com/iEHFP2737cna]
+
+(手机下载请用via浏览器修改为“电脑模式”再缩小到屏幕中央下载)
+
+*【123盘】提取码：ycyc
+
+[https://www.123pan.com/s/aVFtVv-6TrOA.html]
+
+===吾爱破解===
+[https://www.52pojie.cn/thread-1953333-1-1.html]
