@@ -34,7 +34,7 @@
 
 == 下载 ==
 === Github仓库 ===
-[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/GPS%20tracker]
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/GPS%20tracker 前往]
 
 ===网盘===
 * 【蓝奏】提取码：ycyc
