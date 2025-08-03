@@ -19,7 +19,7 @@
 == 下载==
 
 ===Github仓库===
-[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/Network20%Scanner 前往]
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/Network%20Scanner 前往]
 ===网盘===
 *【蓝奏】提取码：ycyc
 
