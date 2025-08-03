@@ -1,0 +1,41 @@
+== 软件介绍 ==
+
+一款简单的屏幕锁定工具，通过创建悬浮窗屏蔽触摸，用来防止误触，效果类似于一些视频播放器的锁定按钮，但是全局性的（部分机型还可锁定按键）。
+
+软件支持多种锁定与解锁工具，体积小巧，功能简单。
+
+== 版本信息 ==
+
+*版本：3.1.4
+
+*修改内容：'''予澄 原创汉化'''
+
+== 更多内容 ==
+
+*声明：发布的成品软件仅涉及汉化界面语言，原软件包来自他人修改的完整功能英文版。因此非官方包来源，但已在自己手机上运行。
+
+*安全信息：安装包Sha256值：1645cbb2aad53c09ba047f61cf74a8a24b662a4314aecdf726da69982154c77d；Virustotal安全报告：[https://www.virustotal.com/gui/file/1645cbb2aad53c09ba047f61cf74a8a24b662a4314aecdf726da69982154c77d]
+
+== 下载==
+
+===Github仓库===
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/Touch%20Blocker 前往]
+===网盘===
+*【蓝奏】提取码：ycyc
+
+[https://xiaolaoshu.lanzouv.com/b0pmbxlqj]
+
+(手机下载请用via浏览器修改为“电脑模式”再缩小到屏幕中央下载)
+
+*【123盘】提取码：ycyc
+
+[https://www.123684.com/s/aVFtVv-2G8OA]
+
+[https://www.123865.com/s/aVFtVv-2G8OA]
+
+*【百度】提取码：ycyc
+
+[https://pan.baidu.com/s/1p-fOKKnAbAHIDKd-HbFvTw?pwd=ycyc]
+
+===吾爱破解===
+[https://www.52pojie.cn/thread-2001405-1-1.html]
