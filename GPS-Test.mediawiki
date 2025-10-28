@@ -16,8 +16,7 @@
 
 声明：发布的成品软件仅涉及汉化界面语言，原软件包来自他人修改的完整功能英文版(来源happymod）。
 
-== 下载==
-
+== GPS Test初版汉化下载（不推荐） ==
 ===Github仓库===
 [https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/GPS%20Test 前往]
 ===网盘===
@@ -34,4 +33,20 @@
 (近期若123盘打不开，请将域名.com修改为.cn)
 
 ===吾爱破解===
-[https://www.52pojie.cn/thread-1949932-1-1.html
+[https://www.52pojie.cn/thread-1949932-1-1.html]
+
+==  GPS Test Plus 新版汉化下载  ==
+===Github仓库===
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/tree/main/Softwares/GPS%20Test 前往]（选择GPS Test Plus_1.6.5_zh2）
+===网盘===
+* 【蓝奏】提取码：ycyc
+https://xiaolaoshu.lanzoum.com/b0pn5a5ba
+
+* 【123 盘】提取码：ycyc
+https://www.123865.com/s/aVFtVv-BZKOA?pwd=ycyc#
+
+* 【百度】提取码：ycyc
+https://pan.baidu.com/s/19NmmW5bVHJc9zAGDKHO6sg?pwd=ycyc
+
+===吾爱破解===
+[https://www.52pojie.cn/thread-2068564-1-1.html]
