@@ -1,0 +1,43 @@
+<blockquote>本软件又名“GPS Status”，由Propane Apps发行。<br>对于我先前汉化的，由examobile发行同名软件，参见：[[GPS Data]]</blockquote>
+
+== 软件介绍 ==
+
+一款体积很小、极简风格的的卫星状态显示工具。支持显示各国的各种卫星系统信号与分布。可显示经纬度、海拔、实时速度、日出落时间等。内置了谷歌地图（需要特殊网络环境）
+
+== 版本信息 ==
+
+* 版本：8.0
+
+* 原作者：Propane Apps
+
+* 本软件在Google Play中名为“GPS Status”，但软件内名为GPS Data。
+
+* 修改内容：'''予澄 原创汉化'''
+
+== 更多内容 ==
+
+* 声明：发布的成品软件仅涉及汉化界面语言，原软件包来自Google Play。软件包含广告，但如果你没有特殊的网络环境显示不出来；或你可以断网解决。
+
+* 安全信息：安装包 Sha256 值：b369598bcdb488b0c4bebf63729ae275eb7770b5995649399723f2c411a67d1d；Virustotal 安全报告：[VirusTotal - File - b369598bcdb488b0c4bebf63729ae275eb7770b5995649399723f2c411a67d1d]
+
+== 下载==
+=== Github仓库 ===
+[https://github.com/Yucheng0317/Yucheng-CN-l10n/blob/main/Softwares/GPS%20Data（GPS%20Status）/ 前往]
+===网盘===
+
+* 【蓝奏】提取码：ycyc
+
+[https://xiaolaoshu.lanzoum.com/b0pn9lawb]
+
+(手机下载请用via浏览器修改为“电脑模式”再缩小到屏幕中央下载)
+
+* 【123盘】提取码：ycyc
+
+[https://www.123865.com/s/aVFtVv-BZKOA?pwd=ycyc#]
+
+* 【百度】提取码：ycyc
+
+[https://pan.baidu.com/s/1VmsPPEHLFCSI623oCSdI0g?pwd=ycyc]
+
+=== 吾爱破解 ===
+[https://www.52pojie.cn/thread-2080710-1-1.html]
